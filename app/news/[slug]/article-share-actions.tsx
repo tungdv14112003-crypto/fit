@@ -72,7 +72,7 @@ const ArticleShareActions: React.FC<ArticleShareActionsProps> = ({
     };
 
     return (
-        <div className="flex flex-col gap-2 z-50 sticky top-32 self-start">
+        <div className="flex flex-row lg:flex-col gap-2 z-50 lg:sticky lg:top-32 self-start"
             <button
                 type="button"
                 onClick={handleShareZalo}
